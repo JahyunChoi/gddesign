@@ -1,0 +1,2 @@
+<?php /* 2.1.33:site_and_module#17:module_part_config:rss_49 */
+return unserialize('a:2:{i:0;i:1781853882;i:1;i:-1;}');

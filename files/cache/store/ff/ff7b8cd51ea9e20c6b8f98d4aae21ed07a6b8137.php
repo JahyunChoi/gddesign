@@ -1,0 +1,2 @@
+<?php /* 2.1.33:site_and_module#16:module_config:layout */
+return unserialize('a:2:{i:0;i:1781853876;i:1;i:-1;}');

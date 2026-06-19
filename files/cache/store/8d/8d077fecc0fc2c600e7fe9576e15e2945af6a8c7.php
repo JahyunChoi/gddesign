@@ -1,0 +1,2 @@
+<?php /* 2.1.33:site_and_module#0:module_action_xml:adminlogging:ko:1781764471 */
+return unserialize('a:2:{i:0;i:1781851398;i:1;O:8:"stdClass":13:{s:15:"admin_index_act";s:0:"";s:17:"default_index_act";s:0:"";s:15:"setup_index_act";s:0:"";s:22:"simple_setup_index_act";s:0:"";s:5:"route";O:8:"stdClass":2:{s:3:"GET";a:0:{}s:4:"POST";a:0:{}}s:6:"action";O:8:"stdClass":0:{}s:5:"grant";O:8:"stdClass":0:{}s:4:"menu";O:8:"stdClass":0:{}s:7:"classes";a:0:{}s:10:"namespaces";a:0:{}s:8:"prefixes";a:0:{}s:14:"error_handlers";a:0:{}s:14:"event_handlers";a:0:{}}}');
